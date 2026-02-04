@@ -1,0 +1,65 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #004080;
+    color: white;
+    padding: 10px 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  
+  .brand {
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+  
+  .navbar-links button {
+    background: none;
+    border: none;
+    color: white;
+    margin: 0 10px;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  
+  .navbar-links button:hover {
+    text-decoration: underline;
+  }
+  
+  .logout-btn {
+    background-color: #e60000;
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .logout-btn:hover {
+    background-color: #cc0000;
+  }
+  
+  /* Remove active link styles globally */
+.navbar a.active {
+    background-color: transparent;
+    color: inherit;
+    pointer-events: none;
+  }
+  
+  /* If you want to make sure no active state applies to Login or Register links */
+  .login-page .navbar a.active, .register-page .navbar a.active {
+    background-color: transparent;
+    color: inherit;
+    pointer-events: none;
+  }
+  /* Ensure navbar links are not highlighted when on login or register page */
+body.login-page .navbar a.active,
+body.register-page .navbar a.active {
+  background-color: transparent;
+  color: inherit;
+  pointer-events: none; /* Disable clicking if necessary */
+}

@@ -1,0 +1,16 @@
+<nav class="navbar">
+    <div class="navbar-left">
+      <span class="brand">Ease Bank 🏦</span>
+    </div>
+    <div class="navbar-links">
+      <button (click)="navigate('dashboard')">Dashboard</button>
+      <button (click)="navigate('credit')">Credit</button>
+      <button (click)="navigate('debit')">Debit</button>
+      <button (click)="navigate('transactions')">Transactions</button>
+      <button (click)="navigate('account-management')">Manage Accounts</button>
+    </div>
+    <div class="navbar-right">
+      <button class="logout-btn" (click)="logout()">Logout</button>
+    </div>
+  </nav>
+  

@@ -1,0 +1,29 @@
+<form [formGroup]="creditForm" (ngSubmit)="onSubmit()">
+  <div>
+    <label for="senderAccountNumber">Sender Account Number</label>
+    <input id="senderAccountNumber" formControlName="senderAccountNumber" />
+  </div>
+
+  <div>
+    <label for="receiverAccountNumber">Receiver Account Number</label>
+    <input id="receiverAccountNumber" formControlName="receiverAccountNumber" />
+  </div>
+
+  <div>
+    <label for="amount">Amount</label>
+    <input id="amount" formControlName="amount" />
+  </div>
+
+  <!-- Correct way to bind to disabled using boolean -->
+  <div>
+    <label for="transactionDate">Transaction Date</label>
+    <input
+      id="transactionDate"
+      formControlName="transactionDate"
+      [disabled]="true"  
+    />
+  </div>
+
+  <button type="submit" [disabled]="creditForm.invalid">Submit</button>
+  <div>{{ message }}</div>
+</form>

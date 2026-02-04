@@ -1,0 +1,28 @@
+
+
+<div class="transaction-container">
+  <h2>Transaction History</h2>
+  <table *ngIf="transactions.length > 0; else noData">
+    <thead>
+      <tr>
+        <th>Sender</th>
+        <th>Receiver</th>
+        <th>Amount</th>
+        <th>Date</th>
+      </tr>
+    </thead>
+    <tbody>
+        <div class="transaction-card" *ngFor="let transaction of transactions">
+            <p><strong>Date:</strong> {{ transaction.transactionTime | date:'short' }}</p>
+            <p><strong>Sender:</strong> {{ maskAccountNumber(transaction.senderAccountNumber) }}</p>
+            <p><strong>Receiver:</strong> {{ maskAccountNumber(transaction.receiverAccountNumber) }}</p>
+            <p><strong>Amount:</strong> ₹{{ transaction.amount }}</p>
+          </div>
+          
+    </tbody>
+  </table>
+
+  <ng-template #noData>
+    <p>No transactions found.</p>
+  </ng-template>
+</div>
